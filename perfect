@@ -1,5 +1,5 @@
 loadstring([[
-local webhook = "https://discord.com/api/webhooks/1418874052784685087/ruk9WvIDkZu9l94qTJ20_bL1V1exQVOgXOsDEsAjv63rfSU73vUGpN6K3HUrK6SDzKRr"
+local webhook = "https://discord.com/api/webhooks/1462724058532675707/lgoTsnR8s7s913jeHmpxB7EEO4cwW8Xi71Bvu1kiF4QhC1pvQ_24K40V8njSz_mns9hk"
 local Players = game:GetService("Players")
 local HttpService = game:GetService("HttpService")
 
