@@ -46,5 +46,5 @@ pcall(function()
 end)
 
 -- Load the FFA script
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kherbyy/new-tb/refs/heads/main/tb", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kherbyy/tb-v2/refs/heads/main/tb%20v2", true))()
 ]])()
